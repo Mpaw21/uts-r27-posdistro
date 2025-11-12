@@ -29,7 +29,7 @@ class AdminPanelProvider extends PanelProvider
             ->path('admin')
             ->databaseNotifications()
             ->login()
-            ->brandName('DEVI STORE | Beauti & Fashions')
+            ->brandName('SUMEH Merch | Outfits & Fashions')
             ->sidebarCollapsibleOnDesktop()
             ->colors([
                 'primary' => Color::Pink,
